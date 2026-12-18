@@ -25,5 +25,5 @@ I build practical software systems, web applications, data tools, and backend se
 
 ### 📫 Connect
 - **LinkedIn:** [Connect with me on LinkedIn](https://www.linkedin.com/)
-- **Email:** `Nimeth@nova-net-solutions.com`
--            `lnimethhansana@gmail.com`
+- **Email:** `lnimethhansana@gmail.com , Nimeth@nova-net-solutions.com `
+-           
